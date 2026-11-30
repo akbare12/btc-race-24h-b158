@@ -8,4 +8,8 @@ Parameter: k_vol 3.8, anchor offset -79, TP +248, SL 145 (positif), chunk $217/b
 
 ## Hasil grade-local
 
-Belum di-grade.
+- Net PnL: +$8,486274 (2x fees: +$7,959271)
+- Trades: 4, win rate 100%, max drawdown 0,62%, 0 rejected
+- Fee: $0,524301
+- Guardrails met, status finished, L1 regrade reproduced byte for byte
+- action_log_sha256: 7d3a9eb69939f42c02354f4d514915159959f10e1647992f8ad4d7591e89326d
